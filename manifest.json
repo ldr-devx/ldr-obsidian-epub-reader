@@ -1,0 +1,10 @@
+{
+  "id": "ldr-obsidian-epub-reader",
+  "name": "LDR | Epub Reader",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Minimal epub reader for Obsidian. Read your .epub files directly inside your vault.",
+  "author": "LDR_Dev",
+  "authorUrl": "https://github.com/ldr-devx",
+  "isDesktopOnly": false
+}
